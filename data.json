@@ -1,5 +1,5 @@
 {
-  "atualizado": 1796865796674,
+  "atualizado": 1796962618730,
   "fonte": "Gupy + PCI Concursos",
   "itens": [
     {
@@ -16,7 +16,7 @@
       "status": "Aberto",
       "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTI5ODY4ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1796413193315,
-      "visto": 1796865796674
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-hapvidandi-tecnico-enfermagem-hospitalar-radiologia-bauru-sp-bauru",
@@ -32,7 +32,7 @@
       "status": "Aberto",
       "link": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI5MzcxODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795554234762,
-      "visto": 1796865796674
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-hapvidandi-tecnico-radiologia-sp-pronto-atendimento-barretos-raio-x-barreto",
@@ -48,23 +48,7 @@
       "status": "Aberto",
       "link": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI5Mjg3NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795473019724,
-      "visto": 1796865796674
-    },
-    {
-      "id": "auto-vaga-fidi-tecnico-a-em-radiologia-estivadores-santos",
-      "tipo": "Vaga",
-      "orgao": "FIDI",
-      "cargo": "Tecnico (a) Em Radiologia - Estivadores",
-      "banca": "Gupy",
-      "salario": "",
-      "regiao": "Litoral",
-      "cidade": "Santos",
-      "prazo": "Inscrições abertas",
-      "encerra": "2026-12-10",
-      "status": "Aberto",
-      "link": "https://fidi.gupy.io/job/eyJqb2JJZCI6MTI4NTE3OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-      "primeiro": 1795112407728,
-      "visto": 1796865796674
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-grupo-diagmed-unidade-indaiatuba-tecnico-radiologia-intermitente-indaiatuba",
@@ -80,23 +64,7 @@
       "status": "Aberto",
       "link": "https://diagmedindaiatuba.gupy.io/job/eyJqb2JJZCI6MTI4MDQyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795112407728,
-      "visto": 1796865796674
-    },
-    {
-      "id": "auto-vaga-hapvidandi-tecnico-radiologia-sao-jose-rio-preto-sp-sao-jose-do-rio-preto",
-      "tipo": "Vaga",
-      "orgao": "hapvidandi",
-      "cargo": "TECNICO RADIOLOGIA - SÃO JOSÉ RIO PRETO/SP ",
-      "banca": "Gupy",
-      "salario": "",
-      "regiao": "Outras",
-      "cidade": "São José do Rio Preto",
-      "prazo": "Inscrições abertas",
-      "encerra": "2026-12-10",
-      "status": "Aberto",
-      "link": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTQ3MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-      "primeiro": 1795112407728,
-      "visto": 1796865796674
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-rede-d-or-tecnico-de-radiologia-sadt-radiologia-maternidade-star-sao-paulo",
@@ -112,7 +80,23 @@
       "status": "Aberto",
       "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTI3NDA0NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795112407728,
-      "visto": 1796865796674
+      "visto": 1796962618730
+    },
+    {
+      "id": "auto-vaga-grupo-diagmed-unidade-sumare-tecnico-radiologia-intermitente-sumare-sumare",
+      "tipo": "Vaga",
+      "orgao": "Grupo Diagmed - Unidade: Sumaré",
+      "cargo": "TECNICO RADIOLOGIA  - INTERMITENTE - SUMARE",
+      "banca": "Gupy",
+      "salario": "",
+      "regiao": "Outras",
+      "cidade": "Sumaré",
+      "prazo": "Inscrições abertas",
+      "encerra": "2027-01-18",
+      "status": "Aberto",
+      "link": "https://diagmedsumare.gupy.io/job/eyJqb2JJZCI6MTE0MDY1MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "primeiro": 1796962618730,
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-rede-d-or-tecnico-de-radiologia-analia-franco-sao-paulo",
@@ -128,7 +112,7 @@
       "status": "Aberto",
       "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTI1NTMyNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795112407728,
-      "visto": 1796865796674
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-rede-d-or-tecnico-de-radiologia-sadt-itaim-sao-paulo",
@@ -144,7 +128,7 @@
       "status": "Aberto",
       "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTE5NzYwNjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795112407728,
-      "visto": 1796865796674
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-rede-d-or-tecnico-de-radiologia-hospital-vila-nova-star-sao-paulo",
@@ -160,7 +144,23 @@
       "status": "Aberto",
       "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTE5NjkyOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795112407728,
-      "visto": 1796865796674
+      "visto": 1796962618730
+    },
+    {
+      "id": "auto-vaga-odontoprev-promotor-de-servicos-de-radiologia-i-sao-paulo",
+      "tipo": "Vaga",
+      "orgao": "Odontoprev",
+      "cargo": "PROMOTOR DE SERVICOS DE RADIOLOGIA I",
+      "banca": "Gupy",
+      "salario": "",
+      "regiao": "Capital",
+      "cidade": "São Paulo",
+      "prazo": "Inscrições abertas",
+      "encerra": "2026-12-31",
+      "status": "Aberto",
+      "link": "https://vagasodontoprev.gupy.io/job/eyJqb2JJZCI6MTA5MjIwMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+      "primeiro": 1796962618730,
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-hapvidandi-tecnologo-saude-sp-hsv-hospital-salvalus-tomografia-sao-paulo",
@@ -176,7 +176,7 @@
       "status": "Aberto",
       "link": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI5Mjc1MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795473019724,
-      "visto": 1796865796674
+      "visto": 1796962618730
     },
     {
       "id": "auto-vaga-rede-d-or-tecnico-a-de-enfermagem-setores-sadt-ressonancia-magnetica-endosc",
@@ -192,7 +192,7 @@
       "status": "Aberto",
       "link": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTI4MTYyNjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
       "primeiro": 1795112407728,
-      "visto": 1796865796674
+      "visto": 1796962618730
     },
     {
       "id": "auto-concurso-prefeitura-de-jandira-tecnico-em-radiologia-jandira",
@@ -208,23 +208,7 @@
       "status": "Aberto",
       "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil",
       "primeiro": 1795112407728,
-      "visto": 1796865796674
-    },
-    {
-      "id": "auto-vaga-spx-imagem-tecnico-em-radiologia-hospital-municipal-adib-jatene-zona-norte-",
-      "tipo": "Vaga",
-      "orgao": "SPX Imagem",
-      "cargo": "Técnico em Radiologia | Hospital Municipal Adib Jatene | Zona Norte - SP",
-      "banca": "Gupy",
-      "salario": "",
-      "regiao": "Capital",
-      "cidade": "São Paulo",
-      "prazo": "Inscrições abertas",
-      "encerra": "2026-12-10",
-      "status": "Aberto",
-      "link": "https://spx.gupy.io/job/eyJqb2JJZCI6MTI5MTcxNDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-      "primeiro": 1795554234762,
-      "visto": 1796689498826
+      "visto": 1796962618730
     }
   ]
 }
